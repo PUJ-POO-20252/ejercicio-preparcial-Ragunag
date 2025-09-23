@@ -24,7 +24,7 @@ void pausar() {
     cin.get();
 }
 
-// Función principal que ejecuta todo el programa
+// Función principal que ejecuta el programa
 void ejecutarPrograma() {
     int opcion;
 

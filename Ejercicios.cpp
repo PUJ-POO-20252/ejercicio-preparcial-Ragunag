@@ -94,7 +94,7 @@ void ejercicio3() {
         cin >> numeros[i];
     }
 
-    // Ordenamiento burbuja (metodo simple)
+    // Ordenamiento burbuja (método simple)
     for(int i = 0; i < n-1; i++) {
         for(int j = 0; j < n-i-1; j++) {
             if(numeros[j] > numeros[j+1]) {
@@ -192,11 +192,11 @@ void ejercicio6() {
     cout << "\n=== EJERCICIO 6: SECUENCIA DE FIBONACCI ===\n";
 
     int n;
-    cout << "¿Cuantos numeros de la secuencia de Fibonacci deseas ver? ";
+    cout << "¿Cuantos numeros de la secuencia de Fibonacci desea ver? ";
     cin >> n;
 
     if(n <= 0) {
-        cout << "Debes de ingresar un numero positivo." << endl;
+        cout << "Debe ingresar un numero positivo." << endl;
         return;
     }
 
